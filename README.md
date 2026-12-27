@@ -57,13 +57,13 @@ The skills are the same files Limi publishes at [trylimi.com/.well-known/agent-s
 ### Install the skills with the skills CLI
 
 ```bash
-npx skills add OWNER/REPO
+npx skills add tanmay77717237127/limi-plugin
 ```
 
-Replace `OWNER/REPO` with this repository on GitHub. To install one skill:
+To install one skill:
 
 ```bash
-npx skills add OWNER/REPO --skill catalog-studio
+npx skills add tanmay77717237127/limi-plugin --skill catalog-studio
 ```
 
 ### Install the Cursor plugin
