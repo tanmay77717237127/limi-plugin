@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "limi": {
+      "type": "http",
+      "url": "https://trylimi.com/mcp"
+    }
+  }
+}

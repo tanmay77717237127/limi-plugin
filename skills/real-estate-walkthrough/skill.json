@@ -1,0 +1,13 @@
+{
+  "title": "Real estate walkthrough",
+  "icon": "Home",
+  "tagline": "Send a floor plan and get a real-looking film that walks through the property.",
+  "outcomes": [
+    "Every room at its real size and place, built from your plan",
+    "The camera follows the path you draw",
+    "Furniture, materials and light in the style of your photos",
+    "The same house in every shot of a tour"
+  ],
+  "category": "video",
+  "askExample": "Use Limi to make a walkthrough film from this floor plan, from the front door to the kitchen."
+}

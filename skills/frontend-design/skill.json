@@ -1,0 +1,11 @@
+{
+  "title": "Frontend design",
+  "icon": "Globe",
+  "tagline": "A real website for your brand, built with your own photos and videos, live at a link you can share.",
+  "outcomes": [
+    "Several pages, built for phones and laptops",
+    "Your saved products, shots and videos on every page",
+    "One link that stays the same when you ask for changes"
+  ],
+  "askExample": "Use Limi to build a website for our summer collection: a home page, a shop page with our saved products, and a contact page."
+}

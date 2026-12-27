@@ -1,0 +1,18 @@
+{
+  "title": "UI motion promo videos",
+  "icon": "Clapperboard",
+  "tagline": "Turn your app's real interface into a polished launch video, with smooth camera, cursor and drag and drop.",
+  "outcomes": [
+    "Your real UI, animated like a paid launch ad",
+    "A cursor that drags, types and clicks like a person",
+    "Smooth cuts and crisp 4K text",
+    "Starts from a working template, not a blank page"
+  ],
+  "askExample": "Use the UI motion promo skill to make a launch video of our upload flow, in light mode, like this reference ad.",
+  "apps": [
+    "claude-code",
+    "cursor",
+    "vscode",
+    "cli"
+  ]
+}

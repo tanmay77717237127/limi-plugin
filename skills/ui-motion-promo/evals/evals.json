@@ -1,0 +1,23 @@
+{
+  "skill_name": "ui-motion-promo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a 15-second launch video of our upload flow: drag the product photo and an inspiration photo in, show it working, then the final image. Light mode, our real UI. Like this ad: https://static.higgsfield.ai/gpt-astra/astra-paid-ad-banner.mp4",
+      "expected_output": "Looks in the repo for theme, logo and real images first; designs new video-only screens (not a copy of the page) built from the product's own parts (theme tokens, loading indicator, placeholder effect, icon glyphs, state words) instead of generic stand-ins; asks one short message for what is missing; measures the reference with measure-rhythm.py and measure-camera.py; builds one continuous shot with no zoom and no shadows; both photos carried as cards at final size; each motion finishes before the next; work shown in one card that builds the image; sounds only on visible events; renders 4K 60 fps; reports which frames were checked.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Animate our CRM: a deal gets dragged from Qualified to Won and the revenue number goes up. 10 seconds, vertical for LinkedIn.",
+      "expected_output": "Adds a 1080x1920 composition and lays the board out for it; drags the deal on the drag curve with the cursor locked to it and centred blur; counts revenue up with ease-out; no bounce, no zoom; asks only for real deal names and amounts if the repo has none.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "The last version felt rushed and the camera keeps moving too much. v3 was better. Also add sound.",
+      "expected_output": "Restores v3 and changes only the named parts; keeps the camera still between moves; slows pacing with holds, not slower motion; makes a numbered sound audition from the hosted library instead of picking sounds blind; places only the sounds the user chooses, peaks on their frames.",
+      "files": []
+    }
+  ]
+}

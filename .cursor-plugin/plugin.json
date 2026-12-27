@@ -1,0 +1,35 @@
+{
+  "name": "limi",
+  "displayName": "Limi",
+  "version": "1.0.0",
+  "description": "Make product photos, catalog shots, ads, videos and brand websites with Limi from inside Cursor. Connects to the Limi MCP server and bundles Limi's agent skills.",
+  "author": {
+    "name": "Plaitr Technology LLC",
+    "email": "tanmay@trylimi.com"
+  },
+  "publisher": "Plaitr Technology LLC",
+  "homepage": "https://trylimi.com",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "limi",
+    "image-generation",
+    "video-generation",
+    "product-photography",
+    "catalog",
+    "ads",
+    "marketing",
+    "website-builder",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "limi",
+    "image",
+    "video",
+    "marketing",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

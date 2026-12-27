@@ -1,0 +1,13 @@
+{
+  "title": "Catalog studio",
+  "icon": "Camera",
+  "tagline": "Drop a product photo and get its standard catalog set, in one house style.",
+  "outcomes": [
+    "45 kinds of product: clothing, Indian wear, shoes, bags, luggage and jewellery",
+    "The same pose, crop and light on every product of a kind",
+    "A model's face only on the shots that show one",
+    "Real details kept, like patterns, logos and stitching"
+  ],
+  "category": "catalog",
+  "askExample": "Use Limi to shoot the standard catalog set for this product."
+}
