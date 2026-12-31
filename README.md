@@ -1,10 +1,26 @@
-# Limi
+# Limi marketing skills for Claude Code, Cursor and Codex
 
 <p align="center">
   <img src="assets/logo.png" alt="Limi logo" width="128" height="128">
 </p>
 
-Make product photos, catalog shots, ads, videos and brand websites with [Limi](https://trylimi.com), from inside Cursor, Claude Code, Codex, VS Code or any agent that supports MCP or Agent Skills.
+Use [Limi](https://trylimi.com) to research competitor ads, find creators and plan your next shoot. Start with examples you already have, or use treg through Limi when your workspace has access.
+
+## How do I turn competitor ads into a brief?
+
+Install the Meta Ad Library research skill:
+
+```bash
+npx skills add tanmay77717237127/limi-plugin --skill meta-ad-research
+```
+
+Try this fictional example in your coding agent. It needs no Limi account or paid lookup:
+
+> Use meta-ad-research. We want barbers to sign up for a trial of our scheduling app. It lets customers book a cancelled slot. Ad A opens on an empty appointment book and ends with a free trial. Ad B opens on a phone alert and ends with a demo. Use only these notes. Give me two openings for the same ad. Spend $0.
+
+**One possible answer:** Open A on a barber turning an empty chair towards the door. Open B on a customer tapping “Book” for the newly available time. Cut both to the same booking confirmation. Keep the offer and audience fixed. Compare completed signups per landing page visit.
+
+[See the full example, including the evidence and missing data](examples/marketing-research.md).
 
 This repository is both a **Cursor plugin** (the Limi MCP server plus Limi's agent skills) and a **skills.sh skill repo** (the same skills under `skills/`).
 
@@ -47,12 +63,26 @@ Setup steps for Cursor: [trylimi.com/mcp/cursor](https://trylimi.com/mcp/cursor)
 
 | Skill | What it does |
 | --- | --- |
+| [`meta-ad-research`](skills/meta-ad-research/SKILL.md) | Compares public Facebook and Instagram ads and writes an original brief with two openings to test. |
+| [`creator-shortlist`](skills/creator-shortlist/SKILL.md) | Finds Instagram, TikTok or YouTube creators and shows which posts support each recommendation. |
 | [`catalog-studio`](skills/catalog-studio/SKILL.md) | Shoots the standard catalog set for a product, in one house style, across clothing, Indian wear, shoes, bags, luggage and jewellery. |
 | [`real-estate-walkthrough`](skills/real-estate-walkthrough/SKILL.md) | Turns a floor plan into a photorealistic walkthrough film, with every room at its real size and place. |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Builds and publishes a multi-page website for a brand from its own saved products, shots and videos. |
 | [`ui-motion-promo`](skills/ui-motion-promo/SKILL.md) | Builds polished product-UI launch videos in code with Remotion. Runs in coding agents only (needs Node 18+, ffmpeg and Python 3 with numpy). |
 
-The skills are the same files Limi publishes at [trylimi.com/.well-known/agent-skills/index.json](https://trylimi.com/.well-known/agent-skills/index.json). `catalog-studio`, `real-estate-walkthrough` and `frontend-design` call Limi tools, so connect the Limi MCP server first. `ui-motion-promo` renders locally and does not need Limi.
+The two research skills ship here on GitHub. [Limi's own skill library](https://trylimi.com/skills) has a separate catalog. `catalog-studio`, `real-estate-walkthrough` and `frontend-design` call Limi tools, so connect the Limi MCP server first. `ui-motion-promo` renders locally and does not need Limi.
+
+### How do I find creators for a campaign?
+
+```bash
+npx skills add tanmay77717237127/limi-plugin --skill creator-shortlist
+```
+
+> Find creators who teach independent barbers how to run a shop. Start with Instagram in India. Show me one relevant post per creator. Flag unknown audience locations. Show me the search plan before using credits. Don’t contact anyone.
+
+### What does installing a skill give my app?
+
+The CLI installs instructions. For live searches, [connect Limi](https://trylimi.com/mcp) and check that your workspace offers the relevant treg search. Research calls may cost credits. A Limi API key alone does not enable these searches. For the approved brief, developers can [estimate the cost of a photo or video](https://trylimi.com/docs/api/reference) before ordering it.
 
 ### Install the skills with the skills CLI
 
@@ -89,6 +119,8 @@ To try it before it is listed, clone this repository and point Cursor at the loc
 ├── assets/
 │   └── logo.png           Limi logo
 ├── skills/
+│   ├── meta-ad-research/SKILL.md
+│   ├── creator-shortlist/SKILL.md
 │   ├── catalog-studio/SKILL.md
 │   ├── real-estate-walkthrough/SKILL.md
 │   ├── frontend-design/SKILL.md
