@@ -1,0 +1,9 @@
+[
+  { "name": "hook", "text": "The first webcam ever filmed a coffee pot.", "gap": 0.3 },
+  { "name": "walk", "text": "In 1991, scientists kept walking to the pot, and finding it empty.", "gap": 0.35 },
+  { "name": "cam", "text": "So they pointed a camera at it.", "gap": 0.25 },
+  { "name": "web", "text": "Then they put it on the internet.", "gap": 0.2 },
+  { "name": "crowd", "text": "Two million hits later, it was famous.", "gap": 0.4 },
+  { "name": "sell", "text": "And when the lab moved, it sold for over three thousand pounds!", "gap": 0.45 },
+  { "name": "end", "text": "Not bad, for something always empty.", "gap": 1.9 }
+]
