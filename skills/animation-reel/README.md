@@ -59,7 +59,7 @@ It took 24 seconds to render on a recent Mac laptop. A computer with no graphics
 
 | Where | Status |
 |---|---|
-| Claude Code, Cursor, Codex and other agents on your own computer | Every command here is tested on a Mac, and on plain Linux without a graphics card, where it is slow |
+| Claude Code, Cursor, Codex and other agents on your own computer | Every command here is tested on a Mac. On plain Linux without a graphics card, drawing, stopping and carrying on are tested at 2 to 4 seconds a frame, but not yet a whole film |
 | Windows | Written for it, not tested |
 | Chat apps in a browser | Depends on what the app lets its workspace run. If it can't draw, the skill explains how to make the story with Limi's video tools, which looks different |
 
