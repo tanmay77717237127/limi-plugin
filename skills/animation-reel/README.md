@@ -4,7 +4,7 @@ A free, open-source skill that turns a true story, or your own idea, into a fini
 
 Your AI app checks the facts, writes the script, builds the scenes and looks at its own pictures before it renders. The drawing happens in code on your computer, so you can change one face, one word or one camera move without making the rest again.
 
-The `template` folder is a complete 23 second film about the first webcam. It runs before you change a thing.
+The `template` folder is a complete 19 second film about the first webcam. It runs before you change a thing.
 
 ## Install
 
@@ -13,6 +13,12 @@ The `template` folder is a complete 23 second film about the first webcam. It ru
 ```bash
 npx skills add tanmay77717237127/limi-plugin --skill animation-reel
 ```
+
+**From the zip file**
+
+Download [animation-reel-v1.zip](https://github.com/tanmay77717237127/limi-plugin/releases/download/animation-reel-v1/animation-reel-v1.zip) and tell Claude Code:
+
+> I downloaded animation-reel-v1.zip. Unzip it into ~/.claude/skills and check what my computer is missing.
 
 **By hand, for Claude Code**
 
@@ -29,7 +35,7 @@ You need [Node](https://nodejs.org) 20 or newer, [ffmpeg](https://ffmpeg.org/dow
 
 ## Add voices and music with Limi
 
-The skill works without an account: record your own voice, or leave it silent. To have a voice, a song or pictures made for you, connect [Limi](https://trylimi.com) with this address:
+The skill works without an account: it reads your script with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a free voice that runs on your computer, or uses your own recordings. For more voices, a song or pictures, connect [Limi](https://trylimi.com) with this address:
 
 ```
 https://trylimi.com/mcp
@@ -48,7 +54,8 @@ Then type `/mcp`, choose limi and sign in. Steps for other apps are at [trylimi.
 ```bash
 cd template
 npm install
-node film.mjs words --guide    # guessed timing, no voice needed
+node film.mjs voice am_puck    # a free voice; the first time it downloads about 350 MB
+node film.mjs words            # times the film to it (add --guide for guessed timing with no voice)
 node film.mjs mix              # effects and music, made in code
 node film.mjs render           # out/film.mp4
 ```
@@ -67,9 +74,9 @@ It took 24 seconds to render on a recent Mac laptop. A computer with no graphics
 
 ## Credits and licence
 
-MIT, see [LICENSE](LICENSE). Built on [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) by Mr omi, also MIT: the outlines, lens blur, colour, light and painted surfaces in `template/kit` started there. We added the people, the acting, the sets, the sound, a renderer with no licence fee, word timing with no speech software, and the checks. We left out that project's pictures and notes from another channel.
+MIT, see [LICENSE](LICENSE). Built on [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) by Mr omi, also MIT: the outlines, lens blur, colour, light and painted surfaces in `template/kit` started there. We added the people, the acting, the sets, the sound, a renderer with no licence fee, word timing with no speech software, the built-in free voice, and the checks. We left out that project's pictures and notes from another channel.
 
-Installed by npm, not copied here: three.js (MIT), postprocessing (Zlib), esbuild (MIT), playwright-core (Apache 2.0), Inter (SIL Open Font License).
+Installed by npm, not copied here: three.js (MIT), postprocessing (Zlib), esbuild (MIT), playwright-core (Apache 2.0), Inter (SIL Open Font License). Installed by pip when you first use the free voice: kokoro-onnx (MIT), with espeak-ng and phonemizer (GPL 3.0), which run on your computer and put no terms on the sound they make.
 
 The facts in the sample film come from the University of Cambridge's [timeline](https://www.cl.cam.ac.uk/coffee/qsf/timeline.html) and [biography](https://www.cl.cam.ac.uk/coffee/qsf/coffee.html) of the coffee pot.
 
@@ -77,7 +84,7 @@ The facts in the sample film come from the University of Cambridge's [timeline](
 
 | Part | Licence | The line that allows commercial use |
 |---|---|---|
-| Voice: Kokoro, `am_puck` (not included here) | Apache 2.0, [model card](https://huggingface.co/hexgrad/Kokoro-82M) and [voices](https://github.com/thewh1teagle/kokoro-onnx#license) | "With Apache-licensed weights, Kokoro can be deployed anywhere from production environments to personal projects", and "kokoro model and voices: Apache 2.0" |
+| Voice: Kokoro, `am_puck` (downloaded the first time you use it, not copied here) | Apache 2.0, [model card](https://huggingface.co/hexgrad/Kokoro-82M) and [voices](https://github.com/thewh1teagle/kokoro-onnx#license) | "With Apache-licensed weights, Kokoro can be deployed anywhere from production environments to personal projects", and "kokoro model and voices: Apache 2.0" |
 | Music and effects | Ours, MIT with the skill | Made by `mix.py` and `tools/sound.py` from math and noise. No recordings or samples |
 | Captions: Inter | [SIL Open Font License 1.1](https://github.com/rsms/inter/blob/master/LICENSE.txt) | "The requirement for fonts to remain under this license does not apply to any document created using the Font Software" |
 

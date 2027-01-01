@@ -11,6 +11,7 @@ const HOME = path.dirname(fileURLToPath(import.meta.url));
 process.chdir(HOME);
 const HELP = `node film.mjs <command>
 
+  voice [name]            reads script.json aloud with Kokoro, a free voice on this computer -> audio/
   words [--guide]         recordings in audio/ -> word times (--guide: guessed times, no voice needed)
   mix                     mix.py -> out/mix.wav
   sheet <name> <frames>   stills on one sheet, out/<name>.jpg. Frames: 0,45,90 or /15 for every 15th
@@ -44,8 +45,23 @@ function python(list) {
     if (!has(base, ["-m", "venv", ".venv"]) || !has(venv, ["-m", "pip", "install", "-q", "numpy"])) fail("Could not install numpy. Run: pip install numpy");
     py = venv;
   }
+  run(py, list);
+}
+function run(py, list) {
   const r = spawnSync(py, list, { stdio: "inherit", env: { ...process.env, PYTHONPATH: path.join(HOME, "tools"), PYTHONDONTWRITEBYTECODE: "1" } });
-  if (r.status) process.exit(r.status);
+  if (r.status !== 0) process.exit(r.status ?? 1);
+}
+
+// ---- Kokoro lives in its own .venv-voice: it runs on Python 3.10 to 3.14 only ----
+function voice(list) {
+  const py = path.join(HOME, ".venv-voice", process.platform === "win32" ? "Scripts/python.exe" : "bin/python");
+  if (!has(py, ["-c", "import kokoro_onnx"])) {
+    const fits = ["-c", "import sys; sys.exit(not (3, 10) <= sys.version_info[:2] <= (3, 14))"];
+    const base = ["python3.13", "python3.12", "python3.14", "python3.11", "python3.10", "python3", "python"].find((p) => has(p, fits)) ?? fail("The free voice needs Python 3.10 to 3.14. Mac: brew install python@3.13. Others: python.org");
+    console.log("Setting up the free voice in .venv-voice (once)...");
+    if (!has(base, ["-m", "venv", "--clear", ".venv-voice"]) || !has(py, ["-m", "pip", "install", "-q", "kokoro-onnx==0.7.0"])) fail("Could not install the voice. See why with: .venv-voice/bin/python -m pip install kokoro-onnx==0.7.0");
+  }
+  run(py, ["tools/voice.py", ...list]);
 }
 
 // ---- the browser that draws ----
@@ -159,7 +175,8 @@ async function doctor() {
   await p.browser.close();
 }
 
-if (cmd === "words") python(["tools/words.py", ...(opts.guide ? ["--guide"] : [])]);
+if (cmd === "voice") voice(args);
+else if (cmd === "words") python(["tools/words.py", ...(opts.guide ? ["--guide"] : [])]);
 else if (cmd === "mix") python(["mix.py"]);
 else if (cmd === "check") python(["tools/check.py", args[0] ?? "out/film.mp4"]);
 else if (cmd === "sheet") await sheet(...args);

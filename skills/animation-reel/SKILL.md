@@ -95,7 +95,7 @@ Ask which one they want:
 
 - **Their own voice**: one recording per line, saved as `audio/<name>.wav`, `.mp3` or `.m4a`.
 - **Paid, a Limi voice**: read `references/limi.md`. Say the price first and wait for a yes.
-- **A free voice on their computer**: any program that saves a sound file per line works. Check that its licence allows the use they have in mind.
+- **The free voice, Kokoro** (start here when they have no preference): `node film.mjs voice` reads every line on their computer. The first run downloads about 350 MB, so tell them first. Make the first line in two or three voices and let them pick: `af_heart` (warm, American), `am_puck` (lively, American), `bf_emma` (British). Its licence allows business use. A name it says wrong gets a `"say"` with another spelling in `script.json`. It reads English, Spanish, French, Hindi, Italian and Portuguese.
 
 Then `node film.mjs words`. Word times inside a line are estimated from the loudness of the recording. If a beat lands late, install `faster-whisper` with pip and run it again: the times then come from listening to the words.
 
