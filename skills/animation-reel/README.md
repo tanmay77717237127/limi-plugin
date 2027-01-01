@@ -8,7 +8,7 @@ The `template` folder is a complete 23 second film about the first webcam. It ru
 
 ## Install
 
-**Claude Code, Cursor, Codex, VS Code and most coding agents**
+**Claude Code, and other coding agents**
 
 ```bash
 npx skills add tanmay77717237127/limi-plugin --skill animation-reel
@@ -59,9 +59,11 @@ It took 24 seconds to render on a recent Mac laptop. A computer with no graphics
 
 | Where | Status |
 |---|---|
-| Claude Code, Cursor, Codex and other agents on your own computer | Every command here is tested on a Mac. On plain Linux without a graphics card, drawing, stopping and carrying on are tested at 2 to 4 seconds a frame, but not yet a whole film |
+| Claude Code on a Mac | Tested, every command |
+| Cursor, Codex, VS Code and other coding agents | Not tested. The files and commands are the same |
+| Linux without a graphics card | It draws at 2 to 4 seconds a frame, and can stop and carry on. A whole film is not finished yet |
 | Windows | Written for it, not tested |
-| Chat apps in a browser | Depends on what the app lets its workspace run. If it can't draw, the skill explains how to make the story with Limi's video tools, which looks different |
+| Claude on the web, ChatGPT, Limi chat | Not tested. It depends on what the app lets its workspace run. If it can't draw, the skill tells it to say so and explains how to make the story with Limi's video tools, which looks different |
 
 ## Credits and licence
 
@@ -69,4 +71,14 @@ MIT, see [LICENSE](LICENSE). Built on [claude-animated-shorts](https://github.co
 
 Installed by npm, not copied here: three.js (MIT), postprocessing (Zlib), esbuild (MIT), playwright-core (Apache 2.0), Inter (SIL Open Font License).
 
-The facts in the sample film come from the [University of Cambridge](https://www.cl.cam.ac.uk/coffee/qsf/timeline.html).
+The facts in the sample film come from the University of Cambridge's [timeline](https://www.cl.cam.ac.uk/coffee/qsf/timeline.html) and [biography](https://www.cl.cam.ac.uk/coffee/qsf/coffee.html) of the coffee pot.
+
+### What you hear and read in the sample film
+
+| Part | Licence | The line that allows commercial use |
+|---|---|---|
+| Voice: Kokoro, `am_puck` (not included here) | Apache 2.0, [model card](https://huggingface.co/hexgrad/Kokoro-82M) and [voices](https://github.com/thewh1teagle/kokoro-onnx#license) | "With Apache-licensed weights, Kokoro can be deployed anywhere from production environments to personal projects", and "kokoro model and voices: Apache 2.0" |
+| Music and effects | Ours, MIT with the skill | Made by `mix.py` and `tools/sound.py` from math and noise. No recordings or samples |
+| Captions: Inter | [SIL Open Font License 1.1](https://github.com/rsms/inter/blob/master/LICENSE.txt) | "The requirement for fonts to remain under this license does not apply to any document created using the Font Software" |
+
+A voice or song you add has its own licence. Check it before you publish.

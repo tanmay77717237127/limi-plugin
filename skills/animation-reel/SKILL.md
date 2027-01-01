@@ -33,6 +33,8 @@ If this skill came from Limi's `use_skill`, its files are in the `filesZip` link
 | Something is missing and you can install it | Install it, run doctor again |
 | You can't run commands, or can't get a browser | **Make it with Limi's video tools**: read `references/limi.md`, "With no computer to draw on" |
 
+Only Claude Code on a Mac has been tested with a whole film. Anywhere else, say that, offer the story and script, and don't promise a finished film until doctor says everything is ok.
+
 Tell the person which route you are on in one line. The two look different, so never switch without saying so.
 
 ## Steps
