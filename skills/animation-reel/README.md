@@ -6,6 +6,8 @@ Your AI app checks the facts, writes the script, builds the scenes and looks at 
 
 The `template` folder is a complete 19 second film about the first webcam. It runs before you change a thing.
 
+**New to this?** Follow the full guide, with every prompt to copy: [How to make viral animated shorts with Claude](https://trylimi.com/guides/how-to-make-animated-shorts).
+
 ## Install
 
 **Claude Code, and other coding agents**
