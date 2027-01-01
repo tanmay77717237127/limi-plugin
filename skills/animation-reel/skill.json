@@ -1,0 +1,14 @@
+{
+  "title": "Animation reel",
+  "icon": "Clapperboard",
+  "tagline": "Turn a true story or your own idea into a finished cartoon short, with voice, sound and captions.",
+  "outcomes": [
+    "A complete story, from hook to ending",
+    "Your own characters, the same in every shot",
+    "Sound effects, music and captions on the right words",
+    "Starts from a working film, not a blank page"
+  ],
+  "category": "video",
+  "askExample": "Use the animation reel skill to make a 30 second cartoon about a true story. Suggest three, and show me the script first.",
+  "apps": ["claude-code", "cursor", "vscode", "cli"]
+}

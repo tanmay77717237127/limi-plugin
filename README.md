@@ -68,9 +68,10 @@ Setup steps for Cursor: [trylimi.com/mcp/cursor](https://trylimi.com/mcp/cursor)
 | [`catalog-studio`](skills/catalog-studio/SKILL.md) | Shoots the standard catalog set for a product, in one house style, across clothing, Indian wear, shoes, bags, luggage and jewellery. |
 | [`real-estate-walkthrough`](skills/real-estate-walkthrough/SKILL.md) | Turns a floor plan into a photorealistic walkthrough film, with every room at its real size and place. |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Builds and publishes a multi-page website for a brand from its own saved products, shots and videos. |
+| [`animation-reel`](skills/animation-reel/SKILL.md) | Turns a true story or your own idea into a finished cartoon short, with characters, voice, sound and captions. Runs in coding agents (needs Node 20+, ffmpeg, Python 3 and Chrome). |
 | [`ui-motion-promo`](skills/ui-motion-promo/SKILL.md) | Builds polished product-UI launch videos in code with Remotion. Runs in coding agents only (needs Node 18+, ffmpeg and Python 3 with numpy). |
 
-The two research skills ship here on GitHub. [Limi's own skill library](https://trylimi.com/skills) has a separate catalog. `catalog-studio`, `real-estate-walkthrough` and `frontend-design` call Limi tools, so connect the Limi MCP server first. `ui-motion-promo` renders locally and does not need Limi.
+The two research skills ship here on GitHub. [Limi's own skill library](https://trylimi.com/skills) has a separate catalog. `catalog-studio`, `real-estate-walkthrough` and `frontend-design` call Limi tools, so connect the Limi MCP server first. `ui-motion-promo` and `animation-reel` render locally and do not need Limi; connect it to have `animation-reel` make a voice or music.
 
 ### How do I find creators for a campaign?
 
