@@ -83,7 +83,7 @@ export const FILM: Film = {
     }
     if (id === "end") {
       const last = w("end", "empty");
-      s.person(LEAD, -0.52, 0, -0.35, { dir: 24, hold: mug, watch: f > last + 8 ? undefined : [0.3, 1.2, -0.4], pose: actPose(f, [[T.end, { R: [14, -34, 42] }], [last + 8, { base: "slump", R: [14, -30, 44] }, 10]]), face: actFace(f, [[T.end, "neutral"], [last + 8, "deadInside", 7]]) });
+      s.person(LEAD, -0.52, 0, -0.35, { dir: 24, hold: mug, lid: f > FILM.total - 24 ? 0 : undefined, watch: f > last + 8 ? undefined : [0.3, 1.2, -0.4], pose: actPose(f, [[T.end, { R: [14, -34, 42] }], [last + 8, { base: "slump", R: [14, -30, 44] }, 10]]), face: actFace(f, [[T.end, "neutral"], [last + 8, "deadInside", 7]]) });
       potFace(s, f, 0.3, 1.15, -0.38, [[0, "happy"], [last, "smug", 7]], 0.5, f > last + 14 ? [-0.9, 0.2] : [0, 0]);
     }
   },
