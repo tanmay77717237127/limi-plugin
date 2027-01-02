@@ -70,9 +70,10 @@ Setup steps for Cursor: [trylimi.com/mcp/cursor](https://trylimi.com/mcp/cursor)
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Builds and publishes a multi-page website for a brand from its own saved products, shots and videos. |
 | [`animation-reel`](skills/animation-reel/SKILL.md) | Turns a true story or your own idea into a finished cartoon short, with characters, voice, sound and captions. Runs in coding agents (needs Node 20+, ffmpeg, Python 3 and Chrome). |
 | [`hand-drawn-animation`](skills/hand-drawn-animation/SKILL.md) | Makes a 9 to 15 second hand-drawn 2D cartoon with one odd character, and shows the price first. Draws with Limi; joining the clips needs Node 18+ and ffmpeg. |
+| [`psychology-animation`](skills/psychology-animation/SKILL.md) | Turns one real idea about how people behave into a dark little animated story with a calm voice. Runs in coding agents (needs Node 20+, ffmpeg and Python 3.10 to 3.14). |
 | [`ui-motion-promo`](skills/ui-motion-promo/SKILL.md) | Builds polished product-UI launch videos in code with Remotion. Runs in coding agents only (needs Node 18+, ffmpeg and Python 3 with numpy). |
 
-The two research skills ship here on GitHub. [Limi's own skill library](https://trylimi.com/skills) has a separate catalog. `catalog-studio`, `real-estate-walkthrough`, `hand-drawn-animation` and `frontend-design` call Limi tools, so connect the Limi MCP server first. `ui-motion-promo` and `animation-reel` render locally and do not need Limi; connect it to have `animation-reel` make a voice or music.
+The two research skills ship here on GitHub. [Limi's own skill library](https://trylimi.com/skills) has a separate catalog. `catalog-studio`, `real-estate-walkthrough`, `hand-drawn-animation` and `frontend-design` call Limi tools, so connect the Limi MCP server first. `ui-motion-promo`, `animation-reel` and `psychology-animation` render locally and do not need Limi; connect it to have `animation-reel` make a voice or music.
 
 ### How do I find creators for a campaign?
 
@@ -127,6 +128,7 @@ To try it before it is listed, clone this repository and point Cursor at the loc
 │   ├── real-estate-walkthrough/SKILL.md
 │   ├── frontend-design/SKILL.md
 │   ├── hand-drawn-animation/SKILL.md
+│   ├── psychology-animation/SKILL.md
 │   └── ui-motion-promo/SKILL.md
 ├── README.md
 └── LICENSE
@@ -144,4 +146,4 @@ To try it before it is listed, clone this repository and point Cursor at the loc
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). `skills/psychology-animation` has its own [LICENSE](skills/psychology-animation/LICENSE).

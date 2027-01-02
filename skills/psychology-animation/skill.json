@@ -1,0 +1,14 @@
+{
+  "title": "Psychology animation",
+  "icon": "Moon",
+  "tagline": "Turn one real idea about how people behave into a dark little animated story with a calm voice.",
+  "outcomes": [
+    "A full story: a strange start, a turn, the idea's real name and your own life",
+    "Drawn people and places, with one change you can follow without sound",
+    "A free voice, quiet music, sounds and one word at a time on screen",
+    "A finished vertical video, 1080 by 1920"
+  ],
+  "category": "video",
+  "askExample": "Use the psychology animation skill to make a 20 second film. Suggest three real ideas with their sources, and show me the script first.",
+  "apps": ["claude-code", "cursor", "vscode", "cli"]
+}
