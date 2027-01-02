@@ -1,0 +1,49 @@
+{"what":"narration takes x2 (Eric, Chris)","model":"eleven_multilingual_v2","chars":2050,"usd":0,"bucket":"voice"}
+{"what": "cast sheet", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:06"}
+{"what": "s04 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:07"}
+{"what": "s08 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:07"}
+{"what": "s09 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:07"}
+{"what": "s02 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:07"}
+{"what": "s01 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:08"}
+{"what": "s05 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:08"}
+{"what": "s06 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:08"}
+{"what": "s03 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:08"}
+{"what": "s07 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:08"}
+{"what": "s10 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:08"}
+{"what": "s16 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:08"}
+{"what": "s19 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:08"}
+{"what": "s14 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:08"}
+{"what": "s12 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:08"}
+{"what": "s15 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:08"}
+{"what": "s17 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:08"}
+{"what": "s18 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:09"}
+{"what": "s11 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:09"}
+{"what": "s13 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:11"}
+{"what": "s02 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:11"}
+{"what": "s07 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:11"}
+{"what": "s19 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:11"}
+{"what": "s04 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:11"}
+{"what": "s18 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:11"}
+{"what": "s03 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:11"}
+{"what": "s01 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:11"}
+{"what": "s17 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:11"}
+{"what": "s15 still", "model": "gpt-image-2", "usd": 0.03, "bucket": "video", "at": "2026-12-10 12:11"}
+{"what": "s12 clip 3s", "model": "seedance-1.0-pro-fast", "usd": 0.09, "bucket": "video", "at": "2026-12-10 12:13"}
+{"what": "s03 clip 2s", "model": "seedance-1.0-pro-fast", "usd": 0.06, "bucket": "video", "at": "2026-12-10 12:13"}
+{"what": "s08 clip 3s", "model": "seedance-1.0-pro-fast", "usd": 0.09, "bucket": "video", "at": "2026-12-10 12:14"}
+{"what": "s07 clip 2s", "model": "seedance-1.0-pro-fast", "usd": 0.06, "bucket": "video", "at": "2026-12-10 12:14"}
+{"what": "s09 clip 2s", "model": "seedance-1.0-pro-fast", "usd": 0.06, "bucket": "video", "at": "2026-12-10 12:14"}
+{"what": "s06 clip 2s", "model": "seedance-1.0-pro-fast", "usd": 0.06, "bucket": "video", "at": "2026-12-10 12:14"}
+{"what": "s02 clip 2s", "model": "seedance-1.0-pro-fast", "usd": 0.06, "bucket": "video", "at": "2026-12-10 12:14"}
+{"what": "s10 clip 5s", "model": "seedance-1.0-pro-fast", "usd": 0.15, "bucket": "video", "at": "2026-12-10 12:14"}
+{"what": "s04 clip 4s", "model": "seedance-1.0-pro-fast", "usd": 0.12, "bucket": "video", "at": "2026-12-10 12:14"}
+{"what": "s05 clip 3s", "model": "seedance-1.0-pro-fast", "usd": 0.09, "bucket": "video", "at": "2026-12-10 12:14"}
+{"what": "s01 clip 4s", "model": "seedance-1.0-pro-fast", "usd": 0.12, "bucket": "video", "at": "2026-12-10 12:14"}
+{"what": "s18 clip 2s", "model": "seedance-1.0-pro-fast", "usd": 0.06, "bucket": "video", "at": "2026-12-10 12:14"}
+{"what": "s13 clip 2s", "model": "seedance-1.0-pro-fast", "usd": 0.06, "bucket": "video", "at": "2026-12-10 12:14"}
+{"what": "s14 clip 3s", "model": "seedance-1.0-pro-fast", "usd": 0.09, "bucket": "video", "at": "2026-12-10 12:15"}
+{"what": "s11 clip 4s", "model": "seedance-1.0-pro-fast", "usd": 0.12, "bucket": "video", "at": "2026-12-10 12:15"}
+{"what": "s15 clip 3s", "model": "seedance-1.0-pro-fast", "usd": 0.09, "bucket": "video", "at": "2026-12-10 12:15"}
+{"what": "s17 clip 3s", "model": "seedance-1.0-pro-fast", "usd": 0.09, "bucket": "video", "at": "2026-12-10 12:15"}
+{"what": "s16 clip 4s", "model": "seedance-1.0-pro-fast", "usd": 0.12, "bucket": "video", "at": "2026-12-10 12:15"}
+{"what": "s19 clip 5s", "model": "seedance-1.0-pro-fast", "usd": 0.15, "bucket": "video", "at": "2026-12-10 12:15"}

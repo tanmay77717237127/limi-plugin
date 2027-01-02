@@ -1,0 +1,14 @@
+{
+  "title": "3D explainer video",
+  "icon": "Layers",
+  "tagline": "Turn a \"what happens if\" question into a one minute 3D cartoon, with a narrator, captions and a twist.",
+  "outcomes": [
+    "A true story with its sources, before anything is made",
+    "The same characters in 15 to 20 cutaway scenes",
+    "A narrator, captions, music and fast cuts",
+    "The full price first, and a yes before anything paid"
+  ],
+  "category": "video",
+  "askExample": "Use the 3D explainer video skill: if you put a pool on your roof, you get a sky pool. Show me the story and the full price before you make anything.",
+  "apps": ["claude-code", "codex", "cursor", "vscode", "agents"]
+}

@@ -69,6 +69,7 @@ Setup steps for Cursor: [trylimi.com/mcp/cursor](https://trylimi.com/mcp/cursor)
 | [`real-estate-walkthrough`](skills/real-estate-walkthrough/SKILL.md) | Turns a floor plan into a photorealistic walkthrough film, with every room at its real size and place. |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Builds and publishes a multi-page website for a brand from its own saved products, shots and videos. |
 | [`animation-reel`](skills/animation-reel/SKILL.md) | Turns a true story or your own idea into a finished cartoon short, with characters, voice, sound and captions. Runs in coding agents (needs Node 20+, ffmpeg, Python 3 and Chrome). |
+| [`3d-explainer-video`](skills/3d-explainer-video/SKILL.md) | Answers a "what happens if" question with a one minute 3D cartoon, with a narrator and captions, and shows the full price first. Runs in coding agents (needs ffmpeg and Python 3.10 to 3.14). Pictures and clips come from Limi, VidLab or your own files. Shared with permission from its maker, under [its own license](skills/3d-explainer-video/LICENSE). |
 | [`hand-drawn-animation`](skills/hand-drawn-animation/SKILL.md) | Makes a 9 to 15 second hand-drawn 2D cartoon with one odd character, and shows the price first. Draws with Limi; joining the clips needs Node 18+ and ffmpeg. |
 | [`psychology-animation`](skills/psychology-animation/SKILL.md) | Turns one real idea about how people behave into a dark little animated story with a calm voice. Runs in coding agents (needs Node 20+, ffmpeg and Python 3.10 to 3.14). |
 | [`ui-motion-promo`](skills/ui-motion-promo/SKILL.md) | Builds polished product-UI launch videos in code with Remotion. Runs in coding agents only (needs Node 18+, ffmpeg and Python 3 with numpy). |
@@ -127,6 +128,7 @@ To try it before it is listed, clone this repository and point Cursor at the loc
 │   ├── catalog-studio/SKILL.md
 │   ├── real-estate-walkthrough/SKILL.md
 │   ├── frontend-design/SKILL.md
+│   ├── 3d-explainer-video/SKILL.md
 │   ├── hand-drawn-animation/SKILL.md
 │   ├── psychology-animation/SKILL.md
 │   └── ui-motion-promo/SKILL.md
@@ -146,4 +148,4 @@ To try it before it is listed, clone this repository and point Cursor at the loc
 
 ## License
 
-MIT. See [LICENSE](LICENSE). `skills/psychology-animation` has its own [LICENSE](skills/psychology-animation/LICENSE).
+MIT. See [LICENSE](LICENSE). Two folders have their own terms instead: [`3d-explainer-video`](skills/3d-explainer-video/LICENSE) and [`psychology-animation`](skills/psychology-animation/LICENSE).
